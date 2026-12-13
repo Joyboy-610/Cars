@@ -1,0 +1,6 @@
+{
+  "name": "APEX VELOCITY",
+  "description": "Next-generation 3D street and formula racing game with real-time physics, procedural tracks, AI opponents, garage customization, and career progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
